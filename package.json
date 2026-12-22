@@ -1,6 +1,6 @@
 {
   "name": "offering-innovation-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "5-phase problem-to-offering design pipeline for Claude Code. Transforms a problem statement into a market offering design grounded in jobs theory and competitive positioning.",
   "bin": {
     "offering-innovation-plugin": "./bin/install.js"

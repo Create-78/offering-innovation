@@ -19,13 +19,13 @@
     "innovation",
     "strategy"
   ],
-  "author": "willmcdermott-crowe",
+  "author": "Create-78",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/willmcdermott-crowe/offering-innovation.git"
+    "url": "https://github.com/Create-78/offering-innovation.git"
   },
-  "homepage": "https://github.com/willmcdermott-crowe/offering-innovation#readme",
+  "homepage": "https://github.com/Create-78/offering-innovation#readme",
   "engines": {
     "node": ">=14"
   }
